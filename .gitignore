@@ -1,0 +1,24 @@
+# node
+node_modules/
+
+# env files
+.env
+backend/.env
+frontend/.env
+
+# database
+*.sqlite
+*.sqlite3
+
+# build artifacts
+dist/
+build/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
